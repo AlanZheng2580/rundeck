@@ -1,0 +1,29 @@
+description: Admin, all access.
+context:
+  project: '.*' # all projects
+for:
+  resource:
+    - allow: '*' # allow all kinds
+  adhoc:
+    - allow: '*' # allow running arbitrary commands
+  job:
+    - allow: '*' # allow all actions on all jobs
+  node:
+    - allow: '*' # allow all actions on all nodes
+by:
+  group: admin
+
+---
+
+description: Admin, all access.
+context:
+  application: 'rundeck'
+for:
+  resource:
+    - allow: '*' # allow all kinds
+  project:
+    - allow: '*' # allow create, delete, etc.
+  system:
+    - allow: '*' # allow system info access
+by:
+  group: admin
